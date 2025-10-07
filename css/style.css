@@ -1,0 +1,120 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9fb;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #00796b, #009688);
+  color: white;
+  padding: 15px 0;
+}
+.header-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo span { color: #ffe082; }
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+.nav-links li { margin-left: 20px; }
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.nav-links a:hover { color: #ffe082; }
+
+/* Hero */
+.hero {
+  background: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.hero-text h2 { font-size: 2.5rem; }
+.btn {
+  background: #ffe082;
+  color: #004d40;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background: #ffca28;
+  transform: scale(1.05);
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+  background: white;
+}
+.feature {
+  background: #e0f2f1;
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.feature:hover { transform: translateY(-5px); }
+.feature img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* Products */
+.product-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 50px 20px;
+}
+.product-card {
+  background: white;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+.product-card:hover { transform: translateY(-8px); }
+.product-card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+.price {
+  font-weight: 600;
+  color: #00796b;
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  background: #004d40;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
